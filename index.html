@@ -1,0 +1,1194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>强开植入内内植入视频_视频植入形式解析_内内植入与强开植入案例</title>
+<meta name="description" content="强开植入内内植入视频栏目梳理视频植入的常见形式，包含强开植入、内内植入、口播植入、剧情植入与道具植入等条目，提供案例拆解、效果对比与投放选择建议，适合内容创作者与品牌投放人员查阅。">
+<meta name="keywords" content="强开植入形式,内内植入案例,剧情植入拆解,口播植入对比,道具植入策略">
+<style>
+:root{
+  --bg:#0d1117;
+  --bg-soft:#141b24;
+  --panel:#182230;
+  --panel-2:#1f2b3a;
+  --line:#2a3949;
+  --line-soft:#233140;
+  --text:#e8eef5;
+  --text-2:#a9b8c9;
+  --text-3:#7c8ea3;
+  --brand:#ff6a3d;
+  --brand-2:#ffb03a;
+  --brand-soft:rgba(255,106,61,.13);
+  --cyan:#3fd0c9;
+  --cyan-soft:rgba(63,208,201,.12);
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --header-h:60px;
+  --notice-h:38px;
+  --sticky-offset:calc(var(--header-h) + var(--notice-h) + 16px);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);background:var(--bg);color:var(--text);
+  line-height:1.7;font-size:15px;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+ul,ol{padding-left:1.15em}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+
+/* ===== 吸顶公告条 ===== */
+.notice{
+  position:sticky;top:0;z-index:60;height:var(--notice-h);
+  background:linear-gradient(90deg,#ff6a3d,#ff9a3a);
+  color:#1a0e07;font-size:13px;font-weight:600;
+  display:flex;align-items:center;overflow:hidden;
+}
+.notice-inner{
+  width:100%;max-width:1360px;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:14px;white-space:nowrap;overflow:hidden;
+}
+.notice-tag{
+  background:#1a0e07;color:#ffb03a;font-size:11px;padding:1px 8px;border-radius:999px;letter-spacing:.5px;flex:none;
+}
+.notice-scroll{overflow:hidden;flex:1}
+.notice-scroll span{display:inline-block;animation:slide 26s linear infinite}
+@keyframes slide{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.notice a{flex:none;text-decoration:underline;text-underline-offset:3px}
+
+/* ===== 页头 ===== */
+.header{
+  position:sticky;top:var(--notice-h);z-index:55;height:var(--header-h);
+  background:rgba(13,17,23,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line-soft);
+}
+.header-inner{
+  max-width:1360px;margin:0 auto;padding:0 20px;height:100%;
+  display:flex;align-items:center;gap:22px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{width:34px;height:34px;flex:none}
+.logo-text{font-size:17px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.logo-text b{color:var(--brand)}
+.nav{display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  font-size:14px;color:var(--text-2);padding:7px 11px;border-radius:8px;white-space:nowrap;
+  transition:.18s;
+}
+.nav a:hover{color:var(--text);background:var(--panel)}
+.header-actions{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative}
+.search-box input{
+  width:170px;background:var(--panel);border:1px solid var(--line);color:var(--text);
+  font-size:13px;padding:7px 12px;border-radius:999px;outline:none;transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);width:190px}
+.search-box input::placeholder{color:var(--text-3)}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#1a0e07;
+  font-size:13px;font-weight:700;padding:8px 16px;border-radius:999px;border:none;cursor:pointer;
+  white-space:nowrap;transition:.2s;
+}
+.btn-primary:hover{filter:brightness(1.08)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;cursor:pointer}
+
+/* ===== 布局 ===== */
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;grid-template-columns:186px minmax(0,1fr) 250px;gap:26px;
+  padding:26px 0 10px;align-items:start;
+}
+.side-l,.side-r{position:sticky;top:var(--sticky-offset)}
+.side-l{display:flex;flex-direction:column;gap:16px}
+.side-r{display:flex;flex-direction:column;gap:16px}
+
+.panel{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:16px}
+.panel-title{
+  font-size:13px;font-weight:700;color:var(--text-3);letter-spacing:1px;
+  text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:8px;
+}
+.panel-title::before{content:"";width:3px;height:13px;background:var(--brand);border-radius:2px}
+
+/* 频道索引 */
+.channels{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px}
+.channels a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:14px;color:var(--text-2);padding:8px 10px;border-radius:8px;transition:.18s;
+}
+.channels a:hover,.channels a.active{background:var(--brand-soft);color:var(--brand-2)}
+.channels em{font-style:normal;font-size:11px;color:var(--text-3)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;border-radius:20px;
+  background:
+    radial-gradient(900px 320px at 88% -10%,rgba(255,106,61,.20),transparent 62%),
+    radial-gradient(700px 300px at 8% 110%,rgba(63,208,201,.14),transparent 60%),
+    linear-gradient(160deg,#141c26,#101720 70%);
+  border:1px solid var(--line);
+  padding:34px 34px 30px;
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:28px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;
+  color:var(--cyan);background:var(--cyan-soft);border:1px solid rgba(63,208,201,.3);
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;
+}
+.hero-eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--cyan);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.hero h1{
+  font-size:clamp(26px,3.4vw,40px);line-height:1.22;letter-spacing:-.5px;font-weight:900;
+  margin-bottom:14px;
+}
+.hero h1 span{
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{font-size:15px;color:var(--text-2);max-width:52ch;margin-bottom:20px}
+.hero-desc strong{color:var(--text);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.btn-ghost{
+  background:transparent;border:1px solid var(--line);color:var(--text-2);
+  font-size:13px;font-weight:600;padding:9px 18px;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-2)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:20px;font-weight:800;color:var(--brand-2);line-height:1.2}
+.hero-stats div span{font-size:12px;color:var(--text-3)}
+
+/* 首屏视觉：视频分镜构图 */
+.hero-visual{position:relative;height:250px}
+.screen{
+  position:absolute;border-radius:12px;border:1px solid var(--line);overflow:hidden;
+  background:linear-gradient(150deg,#22303f,#182230);box-shadow:var(--shadow);
+}
+.screen.s1{width:70%;height:64%;top:0;left:0;z-index:3}
+.screen.s2{width:56%;height:52%;bottom:0;right:0;z-index:2}
+.screen.s3{width:34%;height:30%;bottom:8%;left:4%;z-index:1;opacity:.65}
+.screen-bar{height:16px;background:#0f1620;display:flex;align-items:center;gap:4px;padding:0 7px}
+.screen-bar i{width:5px;height:5px;border-radius:50%;background:#3a4b5e}
+.screen-body{position:relative;height:calc(100% - 16px);display:flex;align-items:center;justify-content:center}
+.play{
+  width:34px;height:34px;border-radius:50%;background:rgba(255,106,61,.9);
+  display:flex;align-items:center;justify-content:center;
+}
+.play::after{content:"";border-left:11px solid #1a0e07;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.screen-lines{position:absolute;left:10px;bottom:8px;right:10px;display:flex;flex-direction:column;gap:4px}
+.screen-lines i{height:4px;border-radius:2px;background:rgba(255,255,255,.16)}
+.screen-lines i:nth-child(2){width:72%}
+.tag-float{
+  position:absolute;z-index:5;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;
+  background:var(--brand);color:#1a0e07;box-shadow:0 6px 16px rgba(255,106,61,.35);
+  animation:floaty 4s ease-in-out infinite;
+}
+.tag-float.t2{background:var(--cyan);animation-delay:1.4s;right:2%;top:6%}
+.tag-float.t1{left:-4%;top:52%}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+
+/* ===== 主内容排版 ===== */
+.main{display:flex;flex-direction:column;gap:26px;min-width:0}
+section{scroll-margin-top:var(--sticky-offset)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{font-size:20px;font-weight:800;letter-spacing:-.2px;display:flex;align-items:center;gap:10px}
+.sec-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:linear-gradient(var(--brand),var(--brand-2))}
+.sec-head .sub{font-size:12.5px;color:var(--text-3)}
+.sec-link{font-size:13px;color:var(--brand-2);font-weight:600;white-space:nowrap}
+.sec-link:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* 概览正文 */
+.overview{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:22px 24px;font-size:14.6px;color:var(--text-2);
+}
+.overview p+p{margin-top:12px}
+.overview strong{color:var(--text);font-weight:600}
+.overview em{font-style:normal;color:var(--brand-2);font-weight:600}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.22s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,106,61,.45);box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#101720}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.card:hover .card-cover img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:9px;left:9px;font-size:11px;font-weight:700;
+  background:rgba(13,17,23,.82);color:var(--brand-2);padding:2px 9px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-hot{
+  position:absolute;bottom:9px;right:9px;font-size:11px;font-weight:700;
+  background:rgba(255,106,61,.92);color:#1a0e07;padding:2px 9px;border-radius:999px;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15px;font-weight:700;line-height:1.4}
+.card-desc{font-size:12.8px;color:var(--text-3);line-height:1.62;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{
+  font-size:11px;color:var(--cyan);background:var(--cyan-soft);border-radius:5px;padding:1px 7px;
+}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:9px;margin-top:2px}
+.card-meta b{color:var(--brand-2);font-weight:700}
+
+/* 最新更新列表 */
+.updates{display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:6px}
+.update-row{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;
+  padding:10px 12px;border-radius:8px;transition:.16s;
+}
+.update-row:hover{background:var(--panel-2)}
+.update-row time{font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.update-row .ut{font-size:13.6px;color:var(--text-2);line-height:1.5}
+.update-row .ut b{color:var(--text);font-weight:600}
+.update-row .ch{font-size:11px;color:var(--brand-2);background:var(--brand-soft);border-radius:5px;padding:1px 8px;white-space:nowrap}
+
+/* 分类 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:12px 14px;transition:.2s;display:flex;flex-direction:column;gap:3px;
+}
+.cat:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat b{font-size:14px;font-weight:700}
+.cat span{font-size:11.5px;color:var(--text-3)}
+
+/* 深度解析 */
+.deep{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:26px 28px;font-size:14.6px;color:var(--text-2)}
+.deep h3{font-size:16.5px;color:var(--text);font-weight:800;margin:24px 0 10px;display:flex;align-items:center;gap:8px}
+.deep h3:first-of-type{margin-top:0}
+.deep h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand);flex:none}
+.deep p{margin-bottom:11px}
+.deep strong{color:var(--text);font-weight:600}
+.deep ul{margin:6px 0 14px;display:flex;flex-direction:column;gap:6px}
+.deep li::marker{color:var(--brand)}
+.deep .callout{
+  background:var(--bg-soft);border-left:3px solid var(--brand);border-radius:0 8px 8px 0;
+  padding:12px 16px;font-size:13.6px;color:var(--text-2);margin:14px 0;
+}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.compare-col{background:var(--bg-soft);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:15px 16px}
+.compare-col h4{font-size:13.5px;font-weight:800;margin-bottom:8px;color:var(--brand-2)}
+.compare-col.b h4{color:var(--cyan)}
+.compare-col ul{font-size:13px;color:var(--text-2);gap:5px;margin:0}
+
+/* 体验路径 步骤 */
+.steps{display:flex;flex-direction:column;gap:0}
+.step{
+  display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;position:relative;
+  padding-bottom:20px;
+}
+.step:last-child{padding-bottom:0}
+.step::before{content:"";position:absolute;left:21px;top:38px;bottom:0;width:2px;background:var(--line)}
+.step:last-child::before{display:none}
+.step-num{
+  width:44px;height:44px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:15px;background:var(--brand-soft);color:var(--brand-2);
+  border:1px solid rgba(255,106,61,.35);position:relative;z-index:1;
+}
+.step-body{padding-top:6px}
+.step-body h3{font-size:15px;font-weight:700;margin-bottom:5px}
+.step-body p{font-size:13.6px;color:var(--text-3)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+details{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  overflow:hidden;transition:.2s;
+}
+details[open]{border-color:rgba(255,106,61,.4)}
+summary{
+  padding:14px 18px;font-size:14.5px;font-weight:600;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:18px;color:var(--brand-2);font-weight:400;flex:none;transition:.2s}
+details[open] summary::after{transform:rotate(45deg)}
+details .ans{padding:0 18px 16px;font-size:13.8px;color:var(--text-2);line-height:1.75}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:14px 16px;display:flex;flex-direction:column;gap:8px;
+}
+.comment-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:30px;height:30px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;color:#1a0e07;
+}
+.comment-top b{font-size:13px;font-weight:700}
+.comment-top time{font-size:11px;color:var(--text-3);margin-left:auto}
+.comment p{font-size:13px;color:var(--text-2);line-height:1.7}
+.comment .target{font-size:11.5px;color:var(--cyan)}
+
+/* 资讯 */
+.news{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;
+  transition:.2s;
+}
+.news-item:hover{border-color:rgba(63,208,201,.4)}
+.news-item img{width:100%;height:100%;object-fit:cover;min-height:96px}
+.news-body{padding:14px 16px 14px 0;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.news-body h3{font-size:14.8px;font-weight:700;line-height:1.42}
+.news-body p{font-size:12.8px;color:var(--text-3);line-height:1.6}
+.news-meta{font-size:11.5px;color:var(--text-3);display:flex;gap:12px}
+.news-meta b{color:var(--brand-2);font-weight:600}
+
+/* 相关推荐 标签索引 */
+.related{display:flex;flex-wrap:wrap;gap:9px}
+.related a{
+  font-size:13px;padding:7px 14px;border-radius:999px;background:var(--panel);
+  border:1px solid var(--line-soft);color:var(--text-2);transition:.2s;
+}
+.related a:hover{border-color:var(--brand);color:var(--brand-2);background:var(--brand-soft)}
+.related a.hot{color:var(--brand-2);border-color:rgba(255,106,61,.35)}
+
+/* 榜单 */
+.rank{display:flex;flex-direction:column;gap:2px}
+.rank-row{
+  display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:11px;align-items:center;
+  padding:9px 8px;border-radius:8px;transition:.16s;
+}
+.rank-row:hover{background:var(--panel-2)}
+.rank-num{font-size:14px;font-weight:800;color:var(--text-3);text-align:center;font-variant-numeric:tabular-nums}
+.rank-row:nth-child(1) .rank-num{color:var(--brand)}
+.rank-row:nth-child(2) .rank-num{color:var(--brand-2)}
+.rank-row:nth-child(3) .rank-num{color:var(--cyan)}
+.rank-name{font-size:13.4px;color:var(--text-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-name b{color:var(--text);font-weight:600}
+.rank-val{font-size:11.5px;color:var(--text-3);white-space:nowrap}
+
+/* 侧栏小组件 */
+.hot-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px}
+.hot-list li{display:flex;gap:9px;font-size:13px;line-height:1.5;color:var(--text-2)}
+.hot-list li i{font-style:normal;font-weight:800;color:var(--brand);flex:none;width:16px}
+.hot-list li:nth-child(n+4) i{color:var(--text-3)}
+.hot-list a:hover{color:var(--brand-2)}
+
+.timeline{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.timeline li{position:relative;padding-left:16px;font-size:12.8px;color:var(--text-2)}
+.timeline li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.timeline li time{display:block;font-size:11px;color:var(--text-3);margin-top:2px}
+
+.side-cta{
+  background:linear-gradient(150deg,rgba(255,106,61,.16),rgba(63,208,201,.08));
+  border:1px solid rgba(255,106,61,.3);border-radius:var(--radius);padding:16px;
+}
+.side-cta h3{font-size:14px;font-weight:800;margin-bottom:6px}
+.side-cta p{font-size:12.3px;color:var(--text-2);margin-bottom:12px}
+.side-cta button{width:100%;justify-content:center}
+
+/* 搜索反馈 */
+.no-result{
+  display:none;padding:26px;text-align:center;background:var(--panel);
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--text-3);font-size:14px;
+}
+.no-result.show{display:block}
+
+/* ===== 页尾 ===== */
+.footer{
+  margin-top:40px;border-top:1px solid var(--line-soft);background:var(--bg-soft);
+  padding:40px 0 28px;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;margin-bottom:30px}
+.footer-brand p{font-size:13px;color:var(--text-3);margin-top:12px;max-width:34ch;line-height:1.75}
+.footer-col h4{font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px}
+.footer-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.footer-col a{font-size:13px;color:var(--text-3);transition:.16s}
+.footer-col a:hover{color:var(--brand-2)}
+.footer-bottom{
+  border-top:1px solid var(--line-soft);padding-top:20px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:var(--text-3);
+}
+.footer-bottom p{max-width:70ch;line-height:1.7}
+
+/* ===== 响应式 ===== */
+@media(max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .side-r{display:none}
+}
+@media(max-width:1024px){
+  .hero{grid-template-columns:1fr;padding:28px}
+  .hero-visual{height:200px;max-width:420px}
+  .layout{grid-template-columns:minmax(0,1fr);gap:22px}
+  .side-l{position:static;flex-direction:row;gap:14px;flex-wrap:wrap}
+  .side-l .panel{flex:1;min-width:200px}
+  .side-l .panel:first-child{flex-basis:100%}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:740px){
+  body{font-size:14.5px}
+  .nav{display:none}
+  .nav.open{
+    display:flex;position:absolute;top:var(--header-h);left:0;right:0;
+    flex-direction:column;background:var(--bg-soft);border-bottom:1px solid var(--line);
+    padding:10px 16px;gap:2px;z-index:54;
+  }
+  .nav.open a{padding:10px 12px}
+  .menu-toggle{display:block}
+  .header-actions .search-box{display:none}
+  .hero{padding:24px 20px;border-radius:16px}
+  .hero-visual{height:170px}
+  .hero-stats{gap:18px}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .comments{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:150px;min-height:0}
+  .news-body{padding:0 16px 15px}
+  .update-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .update-row time{grid-column:1/-1;font-size:11px}
+  .footer-grid{grid-template-columns:1fr;gap:22px}
+  .deep{padding:20px}
+  .overview{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice" role="status" aria-label="站内更新公告">
+  <div class="notice-inner">
+    <span class="notice-tag">更新</span>
+    <div class="notice-scroll"><span>本周新增 14 条植入案例拆解 · 11 月 25 日上线「强开植入与内内植入对照表」 · 剧情植入评分口径调整已生效&nbsp;&nbsp;&nbsp;&nbsp;本周新增 14 条植入案例拆解 · 11 月 25 日上线「强开植入与内内植入对照表」 · 剧情植入评分口径调整已生效&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
+    <a href="/#updates">查看全部</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="/#top" aria-label="强开植入内内植入视频 首页">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="2" y="6" width="36" height="24" rx="4" stroke="#ff6a3d" stroke-width="2.4"/>
+        <path d="M15 12.5v11l9.5-5.5z" fill="#ffb03a"/>
+        <path d="M8 35h24" stroke="#3fd0c9" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">强开植入内内植入<b>视频</b></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="/#overview">领域概览</a>
+      <a href="/#featured">精选案例</a>
+      <a href="/#updates">最新更新</a>
+      <a href="/#categories">分类</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">体验指南</a>
+      <a href="/#faq">常见问题</a>
+      <a href="/#comments">观众评论</a>
+      <a href="/#news">相关资讯</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索案例 / 类型" aria-label="搜索站内案例与类型">
+      </div>
+      <a class="btn-primary" href="/#featured">看案例库</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+  <div class="layout">
+
+    <!-- 左频道索引 -->
+    <aside class="side-l" aria-label="频道索引">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <ul class="channels">
+          <li><a href="/#featured" class="active">强开植入 <em>38</em></a></li>
+          <li><a href="/#featured">内内植入 <em>26</em></a></li>
+          <li><a href="/#categories">口播植入 <em>44</em></a></li>
+          <li><a href="/#categories">剧情植入 <em>52</em></a></li>
+          <li><a href="/#categories">道具植入 <em>31</em></a></li>
+          <li><a href="/#categories">场景植入 <em>23</em></a></li>
+          <li><a href="/#categories">贴片植入 <em>19</em></a></li>
+          <li><a href="/#categories">软性植入 <em>37</em></a></li>
+          <li><a href="/#deep">植入评分 <em>口径</em></a></li>
+          <li><a href="/#rank">榜单 <em>日更</em></a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-title">快速筛选</div>
+        <ul class="channels">
+          <li><a href="/#featured">近 7 天新条目</a></li>
+          <li><a href="/#featured">评分 8.0 以上</a></li>
+          <li><a href="/#guide">新手先看</a></li>
+          <li><a href="/#featured">争议案例</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 首屏 -->
+      <section class="hero" aria-labelledby="pageTitle">
+        <div>
+          <span class="hero-eyebrow"><span class="dot"></span>视频植入形式 · 案例拆解栏目</span>
+          <h1 id="pageTitle">强开植入内内植入<span>视频</span></h1>
+          <p class="hero-desc">把 <strong>强开植入</strong>、<strong>内内植入</strong>、口播植入、剧情植入、道具植入这五类常见形式放在同一套口径下比较。每个条目给出具体片段位置、出现时长、观感评分和适用品类，方便你在开拍前先判断哪种形式更贴合内容节奏。</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/#featured">浏览 38 条强开植入案例</a>
+            <a class="btn-ghost" href="/#deep">看形式对照解析</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>231</b><span>已拆解条目</span></div>
+            <div><b>8.4</b><span>平均观感评分</span></div>
+            <div><b>14</b><span>本周新增</span></div>
+            <div><b>5</b><span>形式分类</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="screen s1">
+            <div class="screen-bar"><i></i><i></i><i></i></div>
+            <div class="screen-body">
+              <div class="play"></div>
+              <div class="screen-lines"><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="screen s2">
+            <div class="screen-bar"><i></i><i></i><i></i></div>
+            <div class="screen-body">
+              <div class="screen-lines"><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="screen s3">
+            <div class="screen-bar"><i></i><i></i><i></i></div>
+            <div class="screen-body"></div>
+          </div>
+          <span class="tag-float t1">强开 · 0.8 秒</span>
+          <span class="tag-float t2">内内 · 口播段</span>
+        </div>
+      </section>
+
+      <!-- 1. 领域概览 -->
+      <section id="overview" aria-labelledby="overviewTitle">
+        <div class="sec-head">
+          <h2 id="overviewTitle">视频植入形式与当前值得关注的条目</h2>
+          <span class="sub">2026 年 11 月更新</span>
+        </div>
+        <div class="overview">
+          <p>视频植入指的是在一段非广告正片中安排品牌或产品露出的做法，按出现方式大致分为五类。<strong>强开植入</strong>指在片头前几秒、观众尚未进入内容时直接安排露出，通常时长极短、信息密度高，考验第一帧的辨识度；<strong>内内植入</strong>则是把产品放进叙事内部，让角色在推进情节的过程中自然使用，常见于生活流短剧与探店记录。两者在观感上的差别很大，前者拼的是开场记忆点，后者拼的是剧情是否撑得住。</p>
+          <p>另外三类是口播植入、剧情植入和道具植入。口播植入由出镜者面向镜头直接说明，信息最完整但容易打断节奏；剧情植入让产品成为情节推进的一环，例如主角靠某件工具解决麻烦；道具植入只做背景呈现，不参与叙事。当前值得关注的条目包括「开场第三帧」「雨夜便利店」「拆箱第七分钟」等十几个具体案例，覆盖美妆、食品、数码、家居四个品类，每条都标注了露出位置、时长与观感评分。</p>
+          <p>判断一个植入片段是否成立，通常看三点：<em>信息是否在观众分神前送达</em>、<em>露出是否与场景逻辑自洽</em>、<em>重复次数是否超过观感阈值</em>。本栏目按这三个维度给每条案例打分，并在深度解析里给出具体口径，方便你横向比较同类条目的得失。</p>
+        </div>
+      </section>
+
+      <!-- 2. 精选案例 -->
+      <section id="featured" aria-labelledby="featuredTitle">
+        <div class="sec-head">
+          <h2 id="featuredTitle">精选植入案例</h2>
+          <a class="sec-link" href="/#updates">全部 231 条 →</a>
+        </div>
+        <div class="cards" id="cardGrid">
+
+          <article class="card" data-search="开场第三帧 强开植入 美妆 开场">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiangkai-frame03/400/300" alt="开场第三帧强开植入片段分镜封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">强开植入</span>
+              <span class="card-hot">8.9</span>
+            </div>
+            <div class="card-body">
+              <h3>开场第三帧</h3>
+              <div class="tags"><span>美妆</span><span>0.9 秒</span><span>片头</span></div>
+              <p class="card-desc">正片第三帧出现产品正面特写，无旁白、无字幕，全靠画面质感。适合包装辨识度高的品类，缺点是信息量极少，观众记住的是颜色而非卖点。</p>
+              <div class="card-meta"><span>露出 0.9 秒</span><b>观感 8.9</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="雨夜便利店 内内植入 食品 剧情 便利店">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/neinei-store21/400/300" alt="雨夜便利店剧情内内植入场景封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">内内植入</span>
+              <span class="card-hot">9.2</span>
+            </div>
+            <div class="card-body">
+              <h3>雨夜便利店</h3>
+              <div class="tags"><span>食品</span><span>剧情内嵌</span><span>夜戏</span></div>
+              <p class="card-desc">主角夜班收工进店加热便当，产品在对话中被顺手拿起。露出两次共 6 秒，与情节绑定紧密，是内内植入里完成度较高的一条。</p>
+              <div class="card-meta"><span>露出 6 秒</span><b>观感 9.2</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="拆箱第七分钟 口播植入 数码 开箱">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/koubo-min07/400/300" alt="拆箱第七分钟口播植入段落封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">口播植入</span>
+              <span class="card-hot">8.1</span>
+            </div>
+            <div class="card-body">
+              <h3>拆箱第七分钟</h3>
+              <div class="tags"><span>数码</span><span>口播</span><span>开箱</span></div>
+              <p class="card-desc">创作者在拆完配件后切入 40 秒口播，说明接口规格与兼容性。信息完整但节奏明显放缓，适合决策周期长的 3C 品类。</p>
+              <div class="card-meta"><span>露出 40 秒</span><b>观感 8.1</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="灶台三秒 道具植入 家居 厨房">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/daoju-stove33/400/300" alt="灶台三秒道具植入厨房场景封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">道具植入</span>
+              <span class="card-hot">7.6</span>
+            </div>
+            <div class="card-body">
+              <h3>灶台三秒</h3>
+              <div class="tags"><span>家居</span><span>背景露出</span><span>厨房</span></div>
+              <p class="card-desc">产品始终摆在灶台右侧，镜头三次扫过但不给特写。属于低干扰道具植入，观众是否注意到完全取决于构图位置。</p>
+              <div class="card-meta"><span>露出 3 次</span><b>观感 7.6</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="电梯间的第六次 剧情植入 服饰 都市">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/juqing-lift06/400/300" alt="电梯间的第六次剧情植入场景封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">剧情植入</span>
+              <span class="card-hot">8.7</span>
+            </div>
+            <div class="card-body">
+              <h3>电梯间的第六次</h3>
+              <div class="tags"><span>服饰</span><span>情节驱动</span><span>都市</span></div>
+              <p class="card-desc">角色六次进出电梯，外套成为转折线索，产品被写进对话而非单独展示。植入与叙事互为因果，是剧情植入的典型正面样本。</p>
+              <div class="card-meta"><span>露出 5 次</span><b>观感 8.7</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="片尾字幕卡 贴片植入 通用 片尾">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/tiepian-end18/400/300" alt="片尾字幕卡贴片植入画面封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">贴片植入</span>
+              <span class="card-hot">6.8</span>
+            </div>
+            <div class="card-body">
+              <h3>片尾字幕卡</h3>
+              <div class="tags"><span>通用</span><span>片尾</span><span>低成本</span></div>
+              <p class="card-desc">在片尾滚动字幕前插入 3 秒静态卡，不干扰正片但几乎不产生记忆。适合预算有限、只需要露出记录的投放。</p>
+              <div class="card-meta"><span>露出 3 秒</span><b>观感 6.8</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="早餐第一口 内内植入 食品 生活流">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/neinei-break12/400/300" alt="早餐第一口内内植入生活流片段封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">内内植入</span>
+              <span class="card-hot">8.5</span>
+            </div>
+            <div class="card-body">
+              <h3>早餐第一口</h3>
+              <div class="tags"><span>食品</span><span>生活流</span><span>晨间</span></div>
+              <p class="card-desc">记录类内容里主角边做早餐边吃，产品在自然动作里出现。没有刻意台词，靠使用过程传达口感，属于轻量内内植入。</p>
+              <div class="card-meta"><span>露出 12 秒</span><b>观感 8.5</b></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="转场闪屏 强开植入 数码 转场">
+            <div class="card-cover">
+              <img src="https://picsum.photos/seed/qiangkai-flash44/400/300" alt="转场闪屏强开植入画面封面" width="400" height="300" loading="lazy">
+              <span class="card-badge">强开植入</span>
+              <span class="card-hot">7.3</span>
+            </div>
+            <div class="card-body">
+              <h3>转场闪屏</h3>
+              <div class="tags"><span>数码</span><span>0.4 秒</span><span>高频</span></div>
+              <p class="card-desc">在两段内容之间插入极短闪屏，单次几乎无法辨识，需要多次重复才有效。高频使用会拉低观感，属于有争议的强开手法。</p>
+              <div class="card-meta"><span>露出 0.4 秒 ×4</span><b>观感 7.3</b></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="no-result" id="noResult">没有匹配的案例，试试「强开」「内内」「口播」「剧情」等关键词。</div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section id="updates" aria-labelledby="updatesTitle">
+        <div class="sec-head">
+          <h2 id="updatesTitle">最新更新与动态</h2>
+          <span class="sub">11 月 25 日 09:30 汇总</span>
+        </div>
+        <div class="updates">
+          <a class="update-row" href="/#featured"><time>今天 09:30</time><span class="ut"><b>开场第三帧</b> 补充了 4 张逐帧截图，标注产品首次可辨识的时间点</span><span class="ch">强开植入</span></a>
+          <a class="update-row" href="/#featured"><time>今天 08:05</time><span class="ut"><b>雨夜便利店</b> 观感评分由 9.0 上调至 9.2，理由是夜戏光线下包装仍清晰</span><span class="ch">内内植入</span></a>
+          <a class="update-row" href="/#news"><time>昨天 21:10</time><span class="ut"><b>剧情植入评分口径</b> 新增「叙事依赖度」一项，旧条目将在本周内回填</span><span class="ch">规则调整</span></a>
+          <a class="update-row" href="/#featured"><time>昨天 18:42</time><span class="ut"><b>拆箱第七分钟</b> 上传口播段落完整文字稿，标注三处信息重复</span><span class="ch">口播植入</span></a>
+          <a class="update-row" href="/#featured"><time>11 月 23 日</time><span class="ut"><b>电梯间的第六次</b> 新增与「雨夜便利店」的叙事依赖度对照</span><span class="ch">剧情植入</span></a>
+          <a class="update-row" href="/#rank"><time>11 月 23 日</time><span class="ut"><b>本周强开植入榜</b> 前十名中五条来自食品品类，较上周增加两条</span><span class="ch">榜单</span></a>
+          <a class="update-row" href="/#featured"><time>11 月 21 日</time><span class="ut"><b>灶台三秒</b> 补录第二机位素材，背景露出次数由 3 次修正为 4 次</span><span class="ch">道具植入</span></a>
+          <a class="update-row" href="/#news"><time>11 月 19 日</time><span class="ut"><b>内内植入</b> 分类下新增「生活流记录」子类，已迁入 9 条旧案例</span><span class="ch">分类</span></a>
+          <a class="update-row" href="/#comments"><time>11 月 17 日</time><span class="ut"><b>评论区</b> 开放「片段位置」标注，观众可指出具体秒数参与讨论</span><span class="ch">社区</span></a>
+          <a class="update-row" href="/#featured"><time>11 月 15 日</time><span class="ut"><b>早餐第一口</b> 首次上线，附晨间光线下的包装对比图三张</span><span class="ch">内内植入</span></a>
+        </div>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section id="categories" aria-labelledby="catTitle">
+        <div class="sec-head">
+          <h2 id="catTitle">按植入形式分类</h2>
+          <span class="sub">8 个垂类入口</span>
+        </div>
+        <div class="cats">
+          <a class="cat" href="/#featured"><b>强开植入</b><span>片头直出 · 38 条</span></a>
+          <a class="cat" href="/#featured"><b>内内植入</b><span>叙事内嵌 · 26 条</span></a>
+          <a class="cat" href="/#featured"><b>口播植入</b><span>出镜说明 · 44 条</span></a>
+          <a class="cat" href="/#featured"><b>剧情植入</b><span>情节驱动 · 52 条</span></a>
+          <a class="cat" href="/#featured"><b>道具植入</b><span>背景呈现 · 31 条</span></a>
+          <a class="cat" href="/#featured"><b>场景植入</b><span>环境布置 · 23 条</span></a>
+          <a class="cat" href="/#featured"><b>贴片植入</b><span>片尾角标 · 19 条</span></a>
+          <a class="cat" href="/#featured"><b>软性植入</b><span>弱露出 · 37 条</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section id="deep" aria-labelledby="deepTitle">
+        <div class="sec-head">
+          <h2 id="deepTitle">深度解析：五类植入形式的分野与取舍</h2>
+          <span class="sub">约 800 字</span>
+        </div>
+        <div class="deep">
+          <h3>强开植入的核心不是「快」，而是「第一眼可辨」</h3>
+          <p>强开植入常被误解为越短越好，其实真正决定效果的是第一帧的可辨识度。观众在片头阶段注意力尚未集中，如果画面里的产品需要看第二眼才能认出来，那么无论时长是 0.4 秒还是 2 秒，信息都传不出去。「开场第三帧」之所以拿到 8.9 分，是因为它在第三帧就给出正面特写，包装主色占据画面三分之一以上，观众哪怕只扫一眼也能形成颜色记忆。</p>
+          <p>反过来看「转场闪屏」，单次 0.4 秒且画面模糊，必须靠四次重复才勉强成立，代价是观感被拉低到 7.3。这说明强开植入的时长下限取决于画面清晰度，而不是一个固定秒数。判断标准可以简化为：把画面停住，如果 0.3 秒内能说出这是什么品类，时长就够用。</p>
+
+          <h3>内内植入成立的前提是「不用它情节会卡住」</h3>
+          <p>内内植入与剧情植入的边界常被混淆。一个简单的区分方法是做删除测试：把产品从情节里拿掉，如果故事照常推进，那它只是道具；如果角色必须靠这件产品完成某个动作，才够得上内内植入。「雨夜便利店」里主角用店里的加热设备处理便当，这个动作是夜班收工后的固定流程，拿掉产品情节就要改写，因此它站得住。</p>
+          <div class="callout">删除测试同样适用于判断植入是否过度：需要靠台词反复解释才能让观众理解产品作用时，往往说明产品与情节的结合并不牢固，只能靠口播补足。</div>
+
+          <h3>口播植入的信息效率最高，节奏代价也最明显</h3>
+          <p>口播植入在信息完整度上几乎没有对手。「拆箱第七分钟」用 40 秒讲清接口规格、兼容设备和适用场景，这些内容很难靠画面传达。但代价是节奏中断：观众在前六分钟已经进入拆箱节奏，突然切到正面说明，完播率通常会出现一个明显下坠。</p>
+          <p>降低代价的做法有两种。一是把口播拆成两段，每段不超过 20 秒，中间用实际操作画面过渡；二是把口播放在内容自然停顿处，例如拆完主体、准备装回包装盒时，观众的注意力本来就处于间歇状态。</p>
+
+          <h3>强开与内内的组合策略</h3>
+          <p>不少案例会同时使用两种形式：片头用强开建立品类记忆，正片中用内内植入补足使用场景。这种组合的关键在于两次露出的产品信息不能重复。片头负责「是什么」，正片负责「怎么用」，如果两处都在讲外观，第二次露出就变成冗余。</p>
+          <div class="compare">
+            <div class="compare-col">
+              <h4>强开植入更适合</h4>
+              <ul>
+                <li>包装辨识度高的快消品类</li>
+                <li>投放目标以品类记忆为主</li>
+                <li>正片节奏紧凑、无插入空间</li>
+                <li>预算有限、需要高频曝光</li>
+              </ul>
+            </div>
+            <div class="compare-col b">
+              <h4>内内植入更适合</h4>
+              <ul>
+                <li>需要展示使用过程的耐用品</li>
+                <li>内容本身有完整生活场景</li>
+                <li>观众对硬广敏感、易流失</li>
+                <li>可接受较长制作周期</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>评分口径：三个维度怎么打分</h3>
+          <p>本栏目对每条案例按三个维度打分后取加权平均。信息送达看观众在正常播放速度下能否识别品类与核心卖点；场景自洽看露出是否与情节、环境逻辑一致；重复控制看同一产品在单条内容中的出现次数是否超过观感阈值。</p>
+          <ul>
+            <li><strong>信息送达（权重 40%）</strong>：以正常速度播放两次，能否说出品类；播放三次，能否说出一个具体卖点。</li>
+            <li><strong>场景自洽（权重 35%）</strong>：做删除测试，判断产品是否参与情节推进。</li>
+            <li><strong>重复控制（权重 25%）</strong>：单条内容中出现超过三次即扣分，超过五次明显扣分。</li>
+          </ul>
+          <p>三个维度里，场景自洽最难量化，也最能拉开差距。同样是背景露出，「灶台三秒」只拿到 7.6，原因不是露出次数多，而是产品始终处在画面边缘，既不参与情节也没有构图上的强调，观众很难形成印象。把它挪到角色手边、让角色在对话中顺手使用一次，分数就会明显不同。</p>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section id="guide" aria-labelledby="guideTitle">
+        <div class="sec-head">
+          <h2 id="guideTitle">观看与选择路径</h2>
+          <span class="sub">从哪条看起</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h3>先确认你要解决的问题</h3>
+              <p>想建立品类记忆，先看强开植入分类；想展示使用过程，直接进内内植入；需要讲清规格参数，口播植入的信息密度最高。带着问题看，比按评分排序更有效。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h3>用删除测试快速筛掉不合格案例</h3>
+              <p>看完一条案例后问自己：把产品拿掉，这段情节还成立吗？如果成立，说明它只是背景露出，不要把它当作内内植入的参考样本。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h3>对比同品类的两条案例</h3>
+              <p>同为食品品类，「雨夜便利店」与「早餐第一口」的露出时长相差一倍，但评分接近。差别在于前者靠情节，后者靠真实使用动作，两种路径都值得参考，选择取决于你的内容是否有完整生活场景。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h3>最后看重复次数是否可接受</h3>
+              <p>单条内容出现三次以内通常不伤观感，超过五次需要非常强的情节理由。先看案例的露出次数，再看评分，能避免被高分开场误导。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section id="faq" aria-labelledby="faqTitle">
+        <div class="sec-head">
+          <h2 id="faqTitle">常见问题</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>强开植入和内内植入到底有什么区别？</summary>
+            <div class="ans">强开植入发生在观众进入内容之前，通常位于片头几秒，靠画面直接建立品类记忆，不参与叙事；内内植入发生在情节内部，产品被角色实际使用并影响情节走向。判断方法就是删除测试：拿掉产品情节不受影响，是强开或道具；情节无法推进，才是内内植入。</div>
+          </details>
+          <details>
+            <summary>强开植入一般放几秒比较合适？</summary>
+            <div class="ans">没有固定秒数，取决于画面清晰度。把画面停住，能在 0.3 秒内说出品类，时长就够用。「开场第三帧」只有 0.9 秒但评分 8.9，而「转场闪屏」单次 0.4 秒、需要四次重复才成立，评分只有 7.3。清晰度不足时，延长时长比增加次数更划算。</div>
+          </details>
+          <details>
+            <summary>第一次接触这个栏目，从哪个案例看起比较好？</summary>
+            <div class="ans">建议先看「雨夜便利店」和「开场第三帧」这两条。前者是内内植入的正面样本，能看清产品如何参与情节；后者是强开植入的标准做法，能理解片头露出的时长与清晰度关系。两条对照着看，五类形式的差别基本就清楚了。</div>
+          </details>
+          <details>
+            <summary>剧情植入和道具植入怎么区分？</summary>
+            <div class="ans">剧情植入让产品成为情节推进的一环，角色的选择或行动依赖它；道具植入只是把产品放在画面里，不参与任何情节。常见的误区是把频繁出现的背景露出当成剧情植入，出现次数多不等于参与叙事。</div>
+          </details>
+          <details>
+            <summary>口播植入多长算合适？</summary>
+            <div class="ans">单段建议控制在 20 秒以内，需要讲清规格参数时可以拆成两段，中间用实际操作画面过渡。40 秒连续口播在「拆箱第七分钟」里已经出现明显的节奏下坠，评分被压到 8.1。放在内容自然停顿处，观众的接受度会高很多。</div>
+          </details>
+          <details>
+            <summary>同一条内容里出现几次算过度？</summary>
+            <div class="ans">单条内容出现三次以内通常不伤观感，超过五次需要非常强的情节理由。评分口径里重复控制占 25% 权重，超过三次开始扣分。需要注意的是，重复扣分与形式无关，强开和道具植入出现次数过多同样会被扣分。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section id="comments" aria-labelledby="cmtTitle">
+        <div class="sec-head">
+          <h2 id="cmtTitle">观众评论</h2>
+          <span class="sub">16 条 · 11 月 25 日汇总</span>
+        </div>
+        <div class="comments">
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ffb03a">林</span><b>林间有雾</b><time>今天 10:12</time></div>
+            <p>「雨夜便利店」那段确实自然，我看第一遍都没意识到是植入，第二遍才注意到产品出现的位置。</p>
+            <span class="target">评论：雨夜便利店</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#3fd0c9">陈</span><b>陈默不默</b><time>今天 09:48</time></div>
+            <p>强开植入 0.9 秒这个数据挺有意思，我原以为都要两三秒才有效，看来还是看画面清不清楚。</p>
+            <span class="target">评论：开场第三帧</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ff6a3d">赵</span><b>赵四的片场</b><time>今天 08:30</time></div>
+            <p>拆箱第七分钟的口播有点长了，看到一半直接跳过去，信息是全但节奏真的断。</p>
+            <span class="target">评论：拆箱第七分钟</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#8fa3b8">周</span><b>周周看片</b><time>昨天 22:41</time></div>
+            <p>灶台三秒我特意回看了三遍才找到产品，这种背景露出基本等于没露。</p>
+            <span class="target">评论：灶台三秒</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ffb03a">吴</span><b>吴小满</b><time>昨天 20:16</time></div>
+            <p>电梯间那条评分 8.7 我服，外套成了线索之后我反而更在意它，这大概就是剧情植入的上限。</p>
+            <span class="target">评论：电梯间的第六次</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#3fd0c9">郑</span><b>郑一鸣</b><time>昨天 18:03</time></div>
+            <p>删除测试这个方法很实用，我拿自己以前拍的片子试了一下，三条里只有一条能过。</p>
+            <span class="target">评论：深度解析</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ff6a3d">孙</span><b>孙不二</b><time>11 月 23 日</time></div>
+            <p>转场闪屏那种做法我是真的反感，一次两次还行，四次就有点过分了。</p>
+            <span class="target">评论：转场闪屏</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#8fa3b8">何</span><b>何夜行</b><time>11 月 23 日</time></div>
+            <p>早餐第一口那种记录类的内容做内内植入挺讨巧的，成本低还不出戏。</p>
+            <span class="target">评论：早餐第一口</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ffb03a">许</span><b>许三观片</b><time>11 月 22 日</time></div>
+            <p>评分口径里重复控制占 25% 我觉得偏低了，重复多真的很影响观感。</p>
+            <span class="target">评论：评分口径</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#3fd0c9">马</span><b>马灯与胶片</b><time>11 月 21 日</time></div>
+            <p>口播拆成两段的建议很实在，试了一下观众留存确实好一点。</p>
+            <span class="target">评论：口播植入</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ff6a3d">高</span><b>高桥凉茶</b><time>11 月 20 日</time></div>
+            <p>片尾字幕卡 6.8 分我觉得合理，但预算有限的时候它确实是最省事的选项。</p>
+            <span class="target">评论：片尾字幕卡</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#8fa3b8">曹</span><b>曹小北</b><time>11 月 19 日</time></div>
+            <p>内内植入这个词第一次见，看完解释才算明白，原来是产品和情节绑定的意思。</p>
+            <span class="target">评论：内内植入</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ffb03a">李</span><b>李树下</b><time>11 月 18 日</time></div>
+            <p>食品品类在强开榜里占了五个，看来快消确实更适合片头直出。</p>
+            <span class="target">评论：本周强开植入榜</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#3fd0c9">谢</span><b>谢桥边</b><time>11 月 17 日</time></div>
+            <p>我觉得剧情植入最难，写不好就是硬凑，电梯间那条算是把产品写进人物关系里了。</p>
+            <span class="target">评论：剧情植入</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#ff6a3d">罗</span><b>罗小满</b><time>11 月 16 日</time></div>
+            <p>评论区的片段位置标注挺方便，我直接跳到秒数看，省了不少时间。</p>
+            <span class="target">评论：评论区</span>
+          </div>
+          <div class="comment">
+            <div class="comment-top"><span class="avatar" style="background:#8fa3b8">秦</span><b>秦时月落</b><time>11 月 15 日</time></div>
+            <p>建议多补一些耐用品的内内植入案例，现在食品和快消占比太高了。</p>
+            <span class="target">评论：分类建议</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section id="news" aria-labelledby="newsTitle">
+        <div class="sec-head">
+          <h2 id="newsTitle">相关资讯</h2>
+          <span class="sub">近 30 天</span>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-koujing01/600/400" alt="剧情植入评分口径调整公告配图" width="600" height="400" loading="lazy">
+            <div class="news-body">
+              <h3>剧情植入评分新增「叙事依赖度」一项</h3>
+              <p>11 月 24 日起，剧情植入类条目在原有三个维度之外增加叙事依赖度评分，旧条目将在本周内完成回填，预计影响约 30 条案例的排序。</p>
+              <div class="news-meta"><b>11 月 24 日</b><span>规则调整</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-shortdrama02/600/400" alt="生活流短剧植入数量增长配图" width="600" height="400" loading="lazy">
+            <div class="news-body">
+              <h3>生活流短剧内内植入数量环比增长明显</h3>
+              <p>本月新收录的 26 条内内植入案例中，有 17 条来自生活流记录类内容，探店与居家场景成为主要承载形式，食品与家居品类占比最高。</p>
+              <div class="news-meta"><b>11 月 21 日</b><span>类型趋势</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-frameshot03/600/400" alt="逐帧截图功能上线配图" width="600" height="400" loading="lazy">
+            <div class="news-body">
+              <h3>案例详情页新增逐帧截图标注</h3>
+              <p>强开植入条目开始提供逐帧截图，标注产品首次可辨识的具体帧数，首批覆盖「开场第三帧」等 6 条案例，方便对照时长与清晰度的关系。</p>
+              <div class="news-meta"><b>11 月 19 日</b><span>功能更新</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-community04/600/400" alt="评论区秒数标注功能配图" width="600" height="400" loading="lazy">
+            <div class="news-body">
+              <h3>观众评论区开放片段秒数标注</h3>
+              <p>讨论时可附上具体秒数，系统自动生成跳转提示。上线一周内产生 240 条标注，其中「雨夜便利店」加热便当片段被标注次数最多。</p>
+              <div class="news-meta"><b>11 月 17 日</b><span>社区</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-rule05/600/400" alt="重复露出扣分规则细化配图" width="600" height="400" loading="lazy">
+            <div class="news-body">
+              <h3>重复露出扣分规则细化至品类维度</h3>
+              <p>快消品类与耐用品适用不同的重复阈值，快消超过三次开始扣分，耐用品放宽至四次。新规则自 11 月 14 日生效，已影响 12 条案例评分。</p>
+              <div class="news-meta"><b>11 月 14 日</b><span>规则调整</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-oral06/600/400" alt="口播植入文字稿归档配图" width="600" height="400" loading="lazy">
+            <div class="news-body">
+              <h3>口播植入案例开始归档完整文字稿</h3>
+              <p>首批 12 条口播案例附上逐句文字稿，标注信息重复与卖点堆叠位置，为创作者改写口播脚本提供参照，后续将覆盖全部 44 条。</p>
+              <div class="news-meta"><b>11 月 11 日</b><span>内容归档</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section id="related" aria-labelledby="relTitle">
+        <div class="sec-head">
+          <h2 id="relTitle">延伸方向与条目索引</h2>
+        </div>
+        <div class="related">
+          <a href="/#deep" class="hot">删除测试判断法</a>
+          <a href="/#deep">叙事依赖度评分</a>
+          <a href="/#featured">片头三帧构图</a>
+          <a href="/#featured">生活流记录植入</a>
+          <a href="/#guide">口播分段改写</a>
+          <a href="/#featured">夜戏光线露出</a>
+          <a href="/#deep">重复露出阈值</a>
+          <a href="/#rank">本周强开榜</a>
+        </div>
+      </section>
+
+      <!-- 11. 榜单 -->
+      <section id="rank" aria-labelledby="rankTitle">
+        <div class="sec-head">
+          <h2 id="rankTitle">本周强开植入与内内植入榜</h2>
+          <span class="sub">11 月 25 日更新</span>
+        </div>
+        <div class="rank">
+          <a class="rank-row" href="/#featured"><span class="rank-num">1</span><span class="rank-name"><b>雨夜便利店</b> · 食品</span><span class="rank-val">9.2</span></a>
+          <a class="rank-row" href="/#featured"><span class="rank-num">2</span><span class="rank-name"><b>开场第三帧</b> · 美妆</span><span class="rank-val">8.9</span></a>
+          <a class="rank-row" href="/#featured"><span class="rank-num">3</span><span class="rank-name"><b>电梯间的第六次</b> · 服饰</span><span class="rank-val">8.7</span></a>
+          <a class="rank-row" href="/#featured"><span class="rank-num">4</span><span class="rank-name"><b>早餐第一口</b> · 食品</span><span class="rank-val">8.5</span></a>
+          <a class="rank-row" href="/#featured"><span class="rank-num">5</span><span class="rank-name"><b>拆箱第七分钟</b> · 数码</span><span class="rank-val">8.1</span></a>
+          <a class="rank-row" href="/#featured"><span class="rank-num">6</span><span class="rank-name"><b>灶台三秒</b> · 家居</span><span class="rank-val">7.6</span></a>
+          <a class="rank-row" href="/#featured"><span class="rank-num">7</span><span class="rank-name"><b>转场闪屏</b> · 数码</span><span class="rank-val">7.3</span></a>
+          <a class="rank-row" href="/#featured"><span class="rank-num">8</span><span class="rank-name"><b>片尾字幕卡</b> · 通用</span><span class="rank-val">6.8</span></a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="side-r" aria-label="辅助信息">
+      <div class="panel">
+        <div class="panel-title">热门条目</div>
+        <ul class="hot-list">
+          <li><i>1</i><a href="/#featured">雨夜便利店 加热便当片段</a></li>
+          <li><i>2</i><a href="/#featured">开场第三帧 正面特写</a></li>
+          <li><i>3</i><a href="/#featured">电梯间外套转折线索</a></li>
+          <li><i>4</i><a href="/#featured">早餐第一口 自然动作</a></li>
+          <li><i>5</i><a href="/#featured">拆箱口播 接口说明段</a></li>
+          <li><i>6</i><a href="/#featured">灶台右侧背景摆放</a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-title">近 7 天时间线</div>
+        <ul class="timeline">
+          <li>强开植入新增 4 条案例<time>11 月 25 日</time></li>
+          <li>叙事依赖度口径上线<time>11 月 24 日</time></li>
+          <li>内内植入子类迁入 9 条<time>11 月 19 日</time></li>
+          <li>评论区秒数标注开放<time>11 月 17 日</time></li>
+          <li>重复扣分规则生效<time>11 月 14 日</time></li>
+        </ul>
+      </div>
+      <div class="side-cta">
+        <h3>提交一条案例</h3>
+        <p>看到值得拆解的植入片段，可以在这里登记片段位置与品类，审核后进入案例库。</p>
+        <button class="btn-primary" type="button" onclick="alert('案例提交入口正在整理，可先在评论区标注片段秒数。')">登记片段</button>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="/#top">
+          <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="6" width="36" height="24" rx="4" stroke="#ff6a3d" stroke-width="2.4"/>
+            <path d="M15 12.5v11l9.5-5.5z" fill="#ffb03a"/>
+            <path d="M8 35h24" stroke="#3fd0c9" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">强开植入内内植入<b>视频</b></span>
+        </a>
+        <p>聚焦视频植入形式的案例拆解栏目，按强开、内内、口播、剧情、道具五类整理片段位置、露出时长与观感评分。</p>
+      </div>
+      <div class="footer-col">
+        <h4>形式分类</h4>
+        <ul>
+          <li><a href="/#featured">强开植入</a></li>
+          <li><a href="/#featured">内内植入</a></li>
+          <li><a href="/#featured">口播植入</a></li>
+          <li><a href="/#featured">剧情植入</a></li>
+          <li><a href="/#featured">道具植入</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="/#overview">领域概览</a></li>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">观看路径</a></li>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#rank">本周榜单</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="/#comments">观众评论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+          <li><a href="/#updates">最新更新</a></li>
+          <li><a href="/#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>页面内案例名称、评分与更新时间为示例内容，用于呈现栏目结构与评分口径，不构成对任何品牌投放效果的承诺。</p>
+      <p>© 2026 强开植入内内植入视频栏目 · 内容整理与社区维护</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 移动端菜单
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+    });
+  }
+  // 本地搜索筛选
+  var input=document.getElementById('siteSearch');
+  var grid=document.getElementById('cardGrid');
+  var noResult=document.getElementById('noResult');
+  if(input&&grid){
+    var cards=[].slice.call(grid.querySelectorAll('.card'));
+    input.addEventListener('input',function(){
+      var q=input.value.trim().toLowerCase();
+      var shown=0;
+      cards.forEach(function(c){
+        var text=(c.getAttribute('data-search')||'')+' '+c.textContent.toLowerCase();
+        var hit=!q||text.toLowerCase().indexOf(q)>-1;
+        c.style.display=hit?'':'none';
+        if(hit)shown++;
+      });
+      noResult.classList.toggle('show',shown===0);
+    });
+  }
+  // 频道高亮
+  var chLinks=[].slice.call(document.querySelectorAll('.channels a'));
+  chLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      chLinks.forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+  </html>
